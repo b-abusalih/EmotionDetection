@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: Please cite the journal article below and record the repository commit you used.
+type: software
+title: Emotion detection of social data | Dataset 1, API scores and notebooks
+authors:
+- family-names: Abu-Salih
+  given-names: Bilal
+url: https://github.com/b-abusalih/EmotionDetection
+keywords:
+- emotion-detection
+- natural-language-processing
+- social-media-analysis
+- jupyter-notebook
+- correlation-analysis
+- dataset
+preferred-citation:
+  type: article
+  title: 'Emotion detection of social data: APIs comparative study'
+  authors:
+  - family-names: Abu-Salih
+    given-names: Bilal
+  - family-names: Alhabashneh
+    given-names: Mohammad
+  - family-names: Zhu
+    given-names: Dengya
+  - family-names: Awajan
+    given-names: Albara
+  - family-names: Alshamaileh
+    given-names: Yazan
+  - family-names: Al-Shboul
+    given-names: Bashar
+  - family-names: Alshraideh
+    given-names: Mohammad
+  journal: Heliyon
+  year: 2023
+  volume: 9
+  issue: 5
+  start: e15926
+  doi: 10.1016/j.heliyon.2023.e15926
+  url: https://doi.org/10.1016/j.heliyon.2023.e15926
